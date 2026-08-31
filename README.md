@@ -12,7 +12,7 @@ Check out the live page here: https://your-username.github.io/your-repo-name/
 
 ## 🚀 Features
 
-* Semantic HTML5: Built using clean, accessible structure (<main>, <section>, <h1>, <p>).
+* Semantic HTML5: Built using clean, accessible structure.
 * Embedded Media: Seamless YouTube integration using standard HTML <iframe> embed elements.
 * Responsive Layout: Designed to present technical learning content clearly across different device sizes.
 
